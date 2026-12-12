@@ -28,18 +28,18 @@ from datetime import datetime, timezone
 import ccxt
 
 # ================== AYARLAR ==================
-MIN_QUOTE_VOLUME = 3_000_000   # 24 saatlik minimum hacim (USDT). 50x'te hacimsiz coin tehlikeli
-MAX_COINS = 200                # hacme gore en buyuk kac coin taransin
+MIN_QUOTE_VOLUME = 300_000  # 24 saatlik minimum hacim (USDT). 50x'te hacimsiz coin tehlikeli
+MAX_COINS = 600               # hacme gore en buyuk kac coin taransin
 TOP_N = 10                     # listede en iyi kac coin gosterilsin
 
 TIMEFRAME = "15m"
 
 LOOKBACK = 200                 # ~50 saat
-MIN_TOUCHES = 3                # guclu seviye icin en az dokunus
+MIN_TOUCHES = 2               # guclu seviye icin en az dokunus
 LEVEL_TOL = 0.004              # seviye kumeleme toleransi
 ENTRY_TOL = 0.003              # seviye secerken tolerans (fiyat seviyenin biraz altina inse de seviye gecerli)
 MIN_WIDTH, MAX_WIDTH = 0.02, 0.08
-MIN_BOUNCES = 2                # alt bolge <-> ust bolge arasinda en az kac gecis
+MIN_BOUNCES = 1              # alt bolge <-> ust bolge arasinda en az kac gecis
 BOUNCE_WINDOW = 120            # gidip gelme icin bakilan mum sayisi (~30 saat)
 
 APPROACH_ZONE = 0.30           # kanalin alt/ust %30'una girince "yaklasiyor" uyarisi ver
