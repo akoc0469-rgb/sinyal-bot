@@ -2,7 +2,7 @@ name: MEXC sinyal tarayici
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -11,7 +11,7 @@ permissions:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
 
@@ -33,7 +33,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python mexc_signal_scanner.py --once
+        run: for i in 1 2 3 4 5 6 7 8 9 10 11; do python mexc_signal_scanner.py --once; sleep 180; done
 
       - name: Durumu kaydet
         if: always()
