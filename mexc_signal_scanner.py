@@ -13,8 +13,8 @@ from datetime import datetime, timezone
 import ccxt
 
 # ================= AYARLAR =================
-MIN_VOLUME = 1_000_000          # 24 saatlik minimum hacim (USDT)
-MAX_COINS = 400                 # hacme gore en buyuk kac coin taransin
+MIN_VOLUME = 300_000       # 24 saatlik minimum hacim (USDT)
+MAX_COINS = 600                 # hacme gore en buyuk kac coin taransin
 EXCLUDE = {"SQQQ", "TQQQ", "EWY", "QQQ", "SPY", "IWM"}   # + sonu STOCK olanlar (hisse/ETF vadelileri)
 CANDLES, WINDOW = 280, 200      # cekilen mum sayisi (~70 saat), kanal analiz penceresi (~50 saat)
 MIN_TOUCHES = 3                 # seviyenin en az kac dokunusu olmali
