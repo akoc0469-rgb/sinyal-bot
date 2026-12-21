@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
 
       - name: ccxt kur
-        run: pip install ccxt
+        run: pip install ccxt matplotlib
 
       - name: Onceki durumu geri yukle
         uses: actions/cache/restore@v4
