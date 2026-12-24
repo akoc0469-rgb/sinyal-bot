@@ -33,7 +33,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: for i in 1 2 3 4 5 6 7 8 9 10 11; do python mexc_signal_scanner.py --once; sleep 180; done
+        run: python mexc_signal_scanner.py --minutes 50
 
       - name: Durumu kaydet
         if: always()
